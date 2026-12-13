@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img">
+<title>WheelWitness</title>
+<defs><linearGradient id="t" x2=".35" y2="1"><stop stop-color="#FFD36E"/><stop offset="1" stop-color="#DA8D20"/></linearGradient></defs>
+<rect x="1" y="1" width="98" height="98" rx="24" fill="#101928" stroke="#354359" stroke-width="2"/>
+<g fill="url(#t)"><path fill-rule='evenodd' d='M50 14a36 36 0 1 1-.1 0M50 26a24 24 0 1 0 .1 0'/><path fill='white' d='M31 50l7-7 9 9 24-25 7 7-31 32z'/></g></svg>

@@ -1,0 +1,54 @@
+{
+  "changed": [],
+  "missing": [],
+  "extra": [],
+  "compare": {
+    "before": {
+      "archive_sha256": "bfff0c0c8a400fadcff66442f5fd672126cbfaa871c855c1431e4695cc45c224",
+      "payload_sha256": "5f4d3323a0630f0eff4b919c3ba21989049c5e3a87fe0bb290317f0c57125076",
+      "integrity": {
+        "changed": [],
+        "missing": [],
+        "extra": []
+      },
+      "portability": {
+        "collisions": [],
+        "conflicts": [],
+        "warnings": []
+      }
+    },
+    "after": {
+      "archive_sha256": "bfff0c0c8a400fadcff66442f5fd672126cbfaa871c855c1431e4695cc45c224",
+      "payload_sha256": "5f4d3323a0630f0eff4b919c3ba21989049c5e3a87fe0bb290317f0c57125076",
+      "integrity": {
+        "changed": [],
+        "missing": [],
+        "extra": []
+      },
+      "portability": {
+        "collisions": [],
+        "conflicts": [],
+        "warnings": []
+      }
+    },
+    "same_archive": true,
+    "same_payload": true,
+    "added": [],
+    "removed": [],
+    "changed": [],
+    "moved": [],
+    "ambiguous": [],
+    "review": {},
+    "path_changes": 0,
+    "candidate_integrity_issues": 0,
+    "candidate_portability_issues": 0
+  },
+  "checks": [
+    {
+      "field": "path_changes",
+      "maximum": 0,
+      "actual": 0,
+      "passed": true
+    }
+  ]
+}
